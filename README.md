@@ -70,4 +70,4 @@ Mira 把不达标的颜色对记在主题目录的 `_status.json` 里。这两�
 
 ## 许可
 
-本仓库以 MIT 许可发布，见 [LICENSE](LICENSE)。
+本仓库以 MIT 许可发布，见 [LICENSE](LICENSE)；上游项目的版权声明见 [NOTICE](NOTICE)。
