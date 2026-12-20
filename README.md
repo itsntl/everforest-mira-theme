@@ -67,3 +67,7 @@ Mira 把不达标的颜色对记在主题目录的 `_status.json` 里。这两�
 - 调色板：[sainnhe/everforest 的 palette.md](https://github.com/sainnhe/everforest/blob/master/palette.md)，medium 档。
 - 语法与终端配色：[sainnhe/everforest-vscode](https://github.com/sainnhe/everforest-vscode)。
 - Everforest 上游是 MIT 许可。
+
+## 许可
+
+本仓库以 MIT 许可发布，见 [LICENSE](LICENSE)。
