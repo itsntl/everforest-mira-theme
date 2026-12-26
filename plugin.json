@@ -1,0 +1,21 @@
+{
+  "name": "everforest-theme",
+  "version": "1.0.0",
+  "description": "Everforest color palette for Mira, with light and dark variants.",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Everforest",
+      "displayNameZh": "Everforest 主题",
+      "icon": "pro.mira/icon.png",
+      "category": "themes",
+      "permissions": [],
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/everforest-dark.json",
+          "pro.mira/themes/everforest-light.json"
+        ]
+      }
+    }
+  }
+}
